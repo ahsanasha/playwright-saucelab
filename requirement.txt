@@ -1,0 +1,5 @@
+pytest
+pytest-playwright
+pytest-rerunfailures
+allure-pytest
+python-dotenv
